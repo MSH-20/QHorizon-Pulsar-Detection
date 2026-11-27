@@ -1,6 +1,5 @@
 # Q//Horizon 2026: 8-Qubit Quantum Machine Learning for Radio Pulsar vs. RFI Classification (HTRU2)
 
-Submission for the **Q//Horizon 2026 Quantum Computing Competition** (The American University in Cairo & Afretec Network).
 
 ## Research Question
 
